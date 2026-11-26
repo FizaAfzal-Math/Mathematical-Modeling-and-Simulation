@@ -1,0 +1,7 @@
+Parameter,Value
+Initial Population,1000.0
+Growth Rate,0.08
+Carrying Capacity,10000.0
+Total Time,50.0
+Time Steps,500.0
+Time Interval,0.1

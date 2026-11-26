@@ -1,0 +1,44 @@
+
+MATHEMATICAL MODELING AND SIMULATION
+Population Growth Project
+
+MODEL PARAMETERS
+----------------
+Initial Population: 1000
+Growth Rate: 0.08
+Carrying Capacity: 10000
+Simulation Time: 50 years
+Time Steps: 500
+
+FINAL RESULTS
+-------------
+Final Exponential Population:
+54598.15
+
+Final Logistic Population:
+8584.86
+
+Final Euler Population:
+8583.40
+
+Mean Absolute Error:
+5.8971
+
+Maximum Absolute Error:
+10.2192
+
+Time to Reach Half Carrying Capacity:
+27.47 years
+
+CONCLUSION
+----------
+The exponential model assumes unlimited growth.
+
+The logistic model considers limited resources
+and a maximum carrying capacity.
+
+Euler's method numerically approximates the
+logistic population growth equation.
+
+The numerical and analytical logistic results
+can be compared using absolute error.
